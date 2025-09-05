@@ -1,0 +1,13 @@
+<div {{ attributes }}>
+    
+    {% set per_page_options = [5, 10, 50, 100, 500] %}
+    
+    <select class="form-select d-inline-block w-auto" id="entriesPerPage" data-model="limit">
+        {% for per_page in per_page_options %}
+            <option value="{{ per_page }}" {% if per_page == this.limit %}selected{% endif %}>
+               {{- per_page -}}
+            </option>
+        {% endfor %}
+    </select>
+    
+</div>
