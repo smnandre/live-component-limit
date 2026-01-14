@@ -19,7 +19,7 @@
         "symfony/flex": "^2.4.7",
         "symfony/form": "7.2.*",
         "symfony/framework-bundle": "7.2.*",
-        "symfony/http-foundation": "7.2.*",
+        "symfony/http-foundation": "7.3.*",
         "symfony/http-kernel": "7.2.*",
         "symfony/monolog-bundle": "^3.10",
         "symfony/routing": "7.2.*",
